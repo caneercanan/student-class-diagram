@@ -33,6 +33,10 @@ public class Student extends Person {
         this.year = year;
     }
 
+    public ArrayList<Enrollment> getEnrollments() {
+        return enrollments;
+    }
+
     @Override
     public String getRole() {
         return "Student";

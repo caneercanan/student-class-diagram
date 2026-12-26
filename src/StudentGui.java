@@ -196,6 +196,11 @@ public class StudentGui extends JFrame {
             showError("Please select a student first");
             return;
         }
+        if (nameField.getText().trim().isEmpty() || surnameField.getText().trim().isEmpty()
+                || emailField.getText().trim().isEmpty() || departmentField.getText().trim().isEmpty()) {
+            showError("Please fill all the fields");
+            return;
+        }
         int year = readYear();
         if (year == -1) {
             return;
